@@ -2,7 +2,7 @@
 
 Predicts whether a telecom customer is likely to churn, with a Flask web app for live predictions and a Power BI dashboard for business reporting.
 
-**Author:** Chaman Kumar Singh · [LinkedIn](https://www.linkedin.com/in/chaman-singh-5a67aa2b6)
+**Author:** Chaman Kumar Singh · [LinkedIn](https://www.linkedin.com/in/chaman-kumar-singh-5a67aa2b6)
 
 ## Dataset facts (`tele_data.csv`)
 
